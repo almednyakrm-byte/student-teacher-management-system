@@ -1,0 +1,43 @@
+{
+  "project_name": "نظام إدارة الطلاب والأساتذة (الحضور، الملاحظات، الدرجات)",
+  "project_type": "school_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "طلاب",
+    "أساتذة",
+    "مقررات"
+  ],
+  "pages": [
+    "login",
+    "register",
+    "list طلاب",
+    "list أساتذة",
+    "list مقررات",
+    "add_student",
+    "add_teacher",
+    "add_course",
+    "attendance",
+    "grades"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "list طلاب",
+      "list أساتذة",
+      "list مقررات"
+    ],
+    "admin": [
+      "list طلاب",
+      "list أساتذة",
+      "list مقررات",
+      "add_student",
+      "add_teacher",
+      "add_course",
+      "attendance",
+      "grades"
+    ]
+  }
+}
